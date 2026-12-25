@@ -1,0 +1,30 @@
+# Copy to config.yaml and adjust for your LAN environment.
+# Environment variables (see .env.example) override values in this file.
+
+gateway:
+  host: "0.0.0.0"
+  port: 8446
+  control_host: "127.0.0.1"
+  control_port: 8081
+  tls_cert: "./certs/fullchain.pem"
+  tls_key: "./certs/server.key"
+  cloud_relay: false
+  public_ip: "192.168.1.1"
+  wifi_ssid: "HomeWiFi"
+  nearby_group_id: "00000000000000000000000000000001"
+  nearby_window_ms: 150
+  dedup_window_sec: 1.5
+  log_dir: "./logs"
+  max_log_bytes: 10485760
+  save_debug_audio: false
+
+xiaozhi:
+  host: "192.168.1.100"
+  port: 8000
+  path: "/xiaozhi/v1/"
+  stt_timeout: 5.0
+  idle_timeout: 10.0
+  total_timeout: 60.0
+  prompt_skip_seconds: 0.8
+  prompt_skip_min_remaining: 2.8
+  mp3_bitrate: "64k"

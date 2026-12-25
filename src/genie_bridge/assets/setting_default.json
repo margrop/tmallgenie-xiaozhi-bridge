@@ -1,0 +1,176 @@
+{
+  "ack": false,
+  "job_id": "",
+  "showEffect": "",
+  "deviceSetting": {
+    "musicLight": {
+      "lightstyle": "",
+      "value": false
+    },
+    "speechSendInterval": {
+      "value": 120
+    },
+    "asrOnGW": {
+      "value": true
+    },
+    "eou": {
+      "enable": true
+    },
+    "vadConfig": {
+      "energyContextCount": 2,
+      "pauseTime": 700,
+      "energyCVCount": 10,
+      "energyThreshold": 90,
+      "ASRStopPolicy": 2
+    },
+    "productCharacter": {
+      "optionalCharacterList": [
+        {
+          "voiceName": "蓝精灵",
+          "productCharacterId": 18,
+          "voiceTypeId": 1,
+          "productVoiceTemplateId": 1
+        },
+        {
+          "voiceName": "可爱小书童",
+          "productCharacterId": 19,
+          "voiceTypeId": 2,
+          "productVoiceTemplateId": 2
+        },
+        {
+          "voiceName": "中性女声",
+          "productCharacterId": 21,
+          "voiceTypeId": 4,
+          "productVoiceTemplateId": 4
+        },
+        {
+          "voiceName": "灵凡",
+          "productCharacterId": 31,
+          "voiceTypeId": 16,
+          "productVoiceTemplateId": 11
+        },
+        {
+          "voiceName": "灵霄",
+          "productCharacterId": 32,
+          "voiceTypeId": 17,
+          "productVoiceTemplateId": 12
+        },
+        {
+          "voiceName": "小仙女",
+          "productCharacterId": 33,
+          "voiceTypeId": 18,
+          "productVoiceTemplateId": 13
+        },
+        {
+          "voiceName": "陈乔恩",
+          "productCharacterId": 213,
+          "voiceTypeId": 20,
+          "productVoiceTemplateId": 15
+        }
+      ],
+      "defaultProductVoiceTemplateId": 13,
+      "defaultProductCharacterId": 33
+    },
+    "voiceType": {
+      "encode": "mp3",
+      "volume": 68,
+      "ttsUrlMinLen": 0,
+      "voiceTypeId": 4,
+      "ttsUrl": false,
+      "speechRate": 520,
+      "productTemplateId": 1,
+      "abandoned": true,
+      "templateId": 206,
+      "value": "ailabfgyy",
+      "pitchRate": 500,
+      "voiceType": "ailabfgyy"
+    },
+    "continuousRadio": {
+      "value": false
+    },
+    "messageColor": {
+      "value": "orange"
+    },
+    "connection": {
+      "reconnectDelayInSeconds": 5
+    },
+    "dsbUnReadMsgLight": {
+      "value": true
+    },
+    "characterId": {
+      "characterVoiceTemplateId": 4,
+      "characterId": 21
+    },
+    "wakeupSound": {
+      "value": true
+    },
+    "extendJson": {
+      "ttsConfig": {
+        "voice": "ailabfgyy",
+        "encode": "mp3",
+        "volume": 68,
+        "speechRate": 20,
+        "pitch": 0,
+        "value": "ailabfgyy",
+        "sampleRate": 16000
+      }
+    },
+    "kidMode-productCharacter": {
+      "optionalCharacterList": [
+        {
+          "voiceName": "米小圈",
+          "productCharacterId": 499,
+          "productVoiceTemplateId": 91
+        }
+      ],
+      "defaultProductVoiceTemplateId": 16,
+      "defaultProductCharacterId": 277
+    },
+    "enableVipTab": {
+      "value": true
+    },
+    "companionControl": {
+      "appControlEnable": true
+    },
+    "productTtsConfig": {
+      "encode": "mp3",
+      "volume": 68,
+      "ttsUrlMinLen": 0,
+      "ttsMode": 0,
+      "speechRate": 520
+    },
+    "ngihtMode": {},
+    "wakeupColor": {
+      "value": "babyblue"
+    },
+    "asrRecordTime": {
+      "value": 8
+    },
+    "dsbMsgLight": {
+      "value": false
+    },
+    "nearbyWakeup": {
+      "enable": true,
+      "value": true
+    },
+    "dsbMsgNotify": {
+      "value": false
+    },
+    "nightMode": {
+      "dsbMicphone": false,
+      "wakeupStyle": "lightWithOpsSound",
+      "start": "00:00",
+      "dsbEasyWakeup": true,
+      "volumeDown": false,
+      "dsbReminder": true,
+      "enable": true,
+      "dsbMsgLight": true,
+      "dsbPhoneNotify": true,
+      "end": "06:00",
+      "dsbSystemDisturb": "null",
+      "dsbLight": false,
+      "dsbMsgNotify": true,
+      "dsbPowerOnStyle": false
+    }
+  }
+}

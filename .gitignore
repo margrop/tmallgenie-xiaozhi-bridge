@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Local config & secrets
+.env
+config.yaml
+certs/*.pem
+certs/*.crt
+certs/*.key
+!certs/.gitkeep
+
+# Runtime data & logs
+data/
+logs/
+*.log
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,14 @@
+services:
+  genie-gateway:
+    build: .
+    container_name: tmallgenie-xiaozhi-bridge
+    restart: unless-stopped
+    ports:
+      - "8446:8446"
+      - "127.0.0.1:8081:8081"
+    env_file:
+      - .env
+    volumes:
+      - ./config.yaml:/app/config.yaml:ro
+      - ./certs:/app/certs:ro
+      - ./logs:/app/logs
